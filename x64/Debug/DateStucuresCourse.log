@@ -1,0 +1,35 @@
+﻿  Source.cpp
+C:\Users\user\source\repos\DateStucuresCourse\DateStucuresCourse\clsString.h(37,20): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\user\source\repos\DateStucuresCourse\DateStucuresCourse\clsString.h(41,23): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\user\source\repos\DateStucuresCourse\DateStucuresCourse\clsString.h(186,21): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\user\source\repos\DateStucuresCourse\DateStucuresCourse\clsString.h(268,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\user\source\repos\DateStucuresCourse\DateStucuresCourse\clsString.h(294,27): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\user\source\repos\DateStucuresCourse\DateStucuresCourse\clsString.h(359,13): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\user\source\repos\DateStucuresCourse\DateStucuresCourse\clsString.h(364,18): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\user\source\repos\DateStucuresCourse\DateStucuresCourse\clsString.h(439,15): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\user\source\repos\DateStucuresCourse\DateStucuresCourse\clsDate.h(192,9): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\user\source\repos\DateStucuresCourse\DateStucuresCourse\clsQueueLine.h(78,36): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\user\source\repos\DateStucuresCourse\DateStucuresCourse\clsQueueLine.h(80,36): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+  DateStucuresCourse.vcxproj -> C:\Users\user\source\repos\DateStucuresCourse\x64\Debug\DateStucuresCourse.exe
